@@ -181,3 +181,5 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-28 16:04:59,Artcoin,HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump,0.000173821,0.0001396,-20.49,-0.72,stop loss,36.49
 2026-11-28 16:42:09,RI,FvNopjpk7upJ4GghufMrJJ7W8aaH2tdoEozDZtUbiYKD,3.72084e-05,2.877e-05,-23.45,-0.86,stop loss,35.63
 2026-11-28 16:51:11,MoonGirl,F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump,0.000124129,0.0001037,-17.29,-0.62,stop loss,35.01
+2026-11-28 18:20:05,ZK6900,CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump,6.18524e-05,6.179e-05,-1.1,-0.03,trailing stop,28.33
+2026-11-28 18:23:07,TIMMY,6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump,0.000143117,0.0001212,-16.16,-0.57,stop loss,31.27

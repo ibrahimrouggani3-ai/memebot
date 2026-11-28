@@ -1,12 +1,12 @@
 {
-  "balance": 31.514857643052906,
+  "balance": 31.267989534926695,
   "positions": {
-    "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump": {
-      "symbol": "TIMMY",
-      "entry": 0.000143117,
-      "peak": 0.0001497,
-      "size": 3.5,
-      "opened": 1795886860.3066833
+    "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump": {
+      "symbol": "CLAUDIO",
+      "entry": 7.784070000000001e-05,
+      "peak": 7.784070000000001e-05,
+      "size": 3.15,
+      "opened": 1795889764.08089
     }
   },
   "seen": [
@@ -192,8 +192,10 @@
     "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
     "FvNopjpk7upJ4GghufMrJJ7W8aaH2tdoEozDZtUbiYKD",
     "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
-    "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump"
+    "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
+    "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
+    "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump"
   ],
   "wins": 71,
-  "losses": 111
+  "losses": 113
 }
