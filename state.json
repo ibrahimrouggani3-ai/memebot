@@ -1,14 +1,6 @@
 {
-  "balance": 28.164770214486385,
-  "positions": {
-    "B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump": {
-      "symbol": "offer",
-      "entry": 5.41259e-05,
-      "peak": 6.015e-05,
-      "size": 3.13,
-      "opened": 1795898896.0073767
-    }
-  },
+  "balance": 30.714678816468062,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -202,5 +194,5 @@
     "B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump"
   ],
   "wins": 73,
-  "losses": 116
+  "losses": 117
 }
