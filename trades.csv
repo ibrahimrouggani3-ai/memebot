@@ -183,3 +183,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-28 16:51:11,MoonGirl,F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump,0.000124129,0.0001037,-17.29,-0.62,stop loss,35.01
 2026-11-28 18:20:05,ZK6900,CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump,6.18524e-05,6.179e-05,-1.1,-0.03,trailing stop,28.33
 2026-11-28 18:23:07,TIMMY,6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump,0.000143117,0.0001212,-16.16,-0.57,stop loss,31.27
+2026-11-28 19:00:15,CLAUDIO,AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump,7.784070000000001e-05,1.414e-06,-98.2,-3.09,stop loss,31.32
