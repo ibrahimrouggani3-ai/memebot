@@ -1,12 +1,12 @@
 {
-  "balance": 28.194638036289092,
+  "balance": 31.24313189510977,
   "positions": {
-    "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": {
-      "symbol": "nelson",
-      "entry": 0.000184527,
-      "peak": 0.000184527,
-      "size": 3.13,
-      "opened": 1795893019.2172694
+    "9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump": {
+      "symbol": "tremps",
+      "entry": 8.2517e-05,
+      "peak": 8.387e-05,
+      "size": 2.92,
+      "opened": 1795896287.2931266
     }
   },
   "seen": [
@@ -195,8 +195,11 @@
     "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
     "AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump",
     "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
-    "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump"
+    "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+    "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+    "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+    "9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump"
   ],
-  "wins": 71,
-  "losses": 114
+  "wins": 73,
+  "losses": 115
 }
