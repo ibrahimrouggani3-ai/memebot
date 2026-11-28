@@ -195,3 +195,5 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-28 22:26:05,KarenBench,4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump,3.54611e-05,5.042e-05,40.76,1.24,take profit,31.69
 2026-11-28 23:00:26,KarenBench,6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump,0.00120998,0.001749,43.1,1.37,take profit,30.2
 2026-11-28 23:01:27,KarenBench,7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump,0.000147662,0.000107,-28.26,-0.81,stop loss,32.25
+2026-11-28 23:36:26,SIS,ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump,0.00042611900000000003,0.0006034,40.19,1.29,take profit,30.64
+2026-11-28 23:40:28,NWO,fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump,7.34068e-05,9.573e-05,29.11,0.84,take profit,34.39
