@@ -1,14 +1,6 @@
 {
-  "balance": 24.437117564183673,
-  "positions": {
-    "74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump": {
-      "symbol": "GROKTIMUS",
-      "entry": 8.53854e-05,
-      "peak": 8.53854e-05,
-      "size": 2.71,
-      "opened": 1795977320.802984
-    }
-  },
+  "balance": 23.529521796301005,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -236,8 +228,10 @@
     "CvjgJMRRjd49pm73DWKAWHfVKH8fP3acj5i9yU9opump",
     "9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd",
     "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
-    "74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump"
+    "74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump",
+    "28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump",
+    "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump"
   ],
   "wins": 87,
-  "losses": 139
+  "losses": 142
 }
