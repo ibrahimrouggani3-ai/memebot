@@ -1,6 +1,21 @@
 {
-  "balance": 32.40480804774308,
-  "positions": {},
+  "balance": 25.578531703161147,
+  "positions": {
+    "38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump": {
+      "symbol": "KarenBench",
+      "entry": 6.54682e-05,
+      "peak": 7.231e-05,
+      "size": 3.24,
+      "opened": 1795920293.8123264
+    },
+    "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump": {
+      "symbol": "ZEN",
+      "entry": 6.60035e-05,
+      "peak": 7.838e-05,
+      "size": 2.84,
+      "opened": 1795920958.9305582
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -205,8 +220,11 @@
     "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
     "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
     "E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
-    "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump"
+    "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump",
+    "38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump",
+    "92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump",
+    "9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump"
   ],
   "wins": 79,
-  "losses": 125
+  "losses": 126
 }
