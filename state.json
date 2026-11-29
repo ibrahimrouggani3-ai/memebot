@@ -1,12 +1,12 @@
 {
-  "balance": 20.727420172642688,
+  "balance": 20.697523628074524,
   "positions": {
-    "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe": {
-      "symbol": "AURA",
-      "entry": 4.62479e-05,
-      "peak": 4.941e-05,
-      "size": 2.05,
-      "opened": 1795987075.6700585
+    "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump": {
+      "symbol": "Cooke",
+      "entry": 5.36714e-05,
+      "peak": 5.36714e-05,
+      "size": 2.26,
+      "opened": 1795993306.1184363
     }
   },
   "seen": [
@@ -242,8 +242,11 @@
     "AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
     "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
     "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
-    "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump"
+    "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump",
+    "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
+    "t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD"
   ],
-  "wins": 88,
-  "losses": 144
+  "wins": 89,
+  "losses": 146
 }
