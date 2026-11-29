@@ -204,3 +204,6 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-29 01:53:05,MoonDoge,DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump,0.000430563,0.000581,33.59,0.93,take profit,33.39
 2026-11-29 01:58:07,USD1,4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump,3.07848e-05,2.19e-05,-29.57,-0.99,stop loss,32.4
 2026-11-29 02:53:57,AI,92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump,0.000101909,7.663e-05,-25.56,-0.75,stop loss,28.42
+2026-11-29 03:40:02,ZEN,9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump,6.60035e-05,2.401e-05,-63.99,-1.82,stop loss,26.6
+2026-11-29 03:42:03,KarenBench,38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump,6.54682e-05,8.636e-05,30.59,0.99,take profit,30.83
+2026-11-29 03:46:05,MemeGuys,5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump,0.000711444,0.0006029,-16.1,-0.5,stop loss,30.34
