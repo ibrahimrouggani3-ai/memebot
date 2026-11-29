@@ -1,13 +1,6 @@
 {
-  "balance": 18.41748473953971,
+  "balance": 20.727420172642688,
   "positions": {
-    "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": {
-      "symbol": "SOLBRO",
-      "entry": 0.000214928,
-      "peak": 0.0002271,
-      "size": 2.27,
-      "opened": 1795987015.468545
-    },
     "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe": {
       "symbol": "AURA",
       "entry": 4.62479e-05,
@@ -248,8 +241,9 @@
     "Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump",
     "AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE",
     "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
-    "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe"
+    "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+    "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump"
   ],
-  "wins": 87,
-  "losses": 143
+  "wins": 88,
+  "losses": 144
 }
