@@ -1,12 +1,12 @@
 {
-  "balance": 23.59668811963456,
+  "balance": 24.437117564183673,
   "positions": {
-    "CvjgJMRRjd49pm73DWKAWHfVKH8fP3acj5i9yU9opump": {
-      "symbol": "POTTER",
-      "entry": 5.9994e-05,
-      "peak": 6.632e-05,
-      "size": 2.67,
-      "opened": 1795972012.933548
+    "74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump": {
+      "symbol": "GROKTIMUS",
+      "entry": 8.53854e-05,
+      "peak": 8.53854e-05,
+      "size": 2.71,
+      "opened": 1795977320.802984
     }
   },
   "seen": [
@@ -234,8 +234,10 @@
     "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump",
     "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
     "CvjgJMRRjd49pm73DWKAWHfVKH8fP3acj5i9yU9opump",
-    "9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd"
+    "9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd",
+    "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+    "74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump"
   ],
-  "wins": 86,
-  "losses": 138
+  "wins": 87,
+  "losses": 139
 }
