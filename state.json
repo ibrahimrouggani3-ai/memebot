@@ -1,10 +1,10 @@
 {
-  "balance": 20.697523628074524,
+  "balance": 18.92083582693045,
   "positions": {
     "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump": {
       "symbol": "Cooke",
       "entry": 5.36714e-05,
-      "peak": 5.36714e-05,
+      "peak": 5.588e-05,
       "size": 2.26,
       "opened": 1795993306.1184363
     }
@@ -245,8 +245,12 @@
     "59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump",
     "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
     "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump",
-    "t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD"
+    "t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD",
+    "eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB",
+    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
+    "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
   ],
   "wins": 89,
-  "losses": 146
+  "losses": 150
 }
