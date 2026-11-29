@@ -1,14 +1,6 @@
 {
-  "balance": 30.946226224195822,
-  "positions": {
-    "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
-      "symbol": "Fortnite2",
-      "entry": 0.000228159,
-      "peak": 0.000228159,
-      "size": 3.44,
-      "opened": 1795912107.9843538
-    }
-  },
+  "balance": 32.40480804774308,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -208,8 +200,13 @@
     "7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
     "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
     "fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump",
-    "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw"
+    "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+    "9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump",
+    "F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump",
+    "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
+    "E2EVwNGgkT6UHUEqpyeXkHBKAUVtTVESemohNrZngSC6",
+    "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump"
   ],
-  "wins": 78,
-  "losses": 120
+  "wins": 79,
+  "losses": 125
 }
