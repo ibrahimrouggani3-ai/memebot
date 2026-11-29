@@ -221,3 +221,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-29 16:17:00,Ani,9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump,0.00012827,9.546e-05,-26.32,-0.73,stop loss,22.27
 2026-11-29 16:17:00,Solve,22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump,0.000251894,0.0003373,32.57,0.73,take profit,25.25
 2026-11-29 16:20:01,BOPZOP,2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX,0.000156853,0.0001323,-16.5,-0.41,stop loss,27.34
+2026-11-29 17:00:51,BADEND,6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump,9.73337e-05,7.594e-05,-22.76,-0.62,stop loss,26.71

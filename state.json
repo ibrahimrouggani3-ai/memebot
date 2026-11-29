@@ -1,6 +1,14 @@
 {
-  "balance": 27.336300038231307,
-  "positions": {},
+  "balance": 24.044953443989023,
+  "positions": {
+    "CvjgJMRRjd49pm73DWKAWHfVKH8fP3acj5i9yU9opump": {
+      "symbol": "POTTER",
+      "entry": 5.9994e-05,
+      "peak": 5.9994e-05,
+      "size": 2.67,
+      "opened": 1795972012.933548
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -223,8 +231,10 @@
     "MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump",
     "9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump",
     "2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
-    "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump"
+    "22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump",
+    "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
+    "CvjgJMRRjd49pm73DWKAWHfVKH8fP3acj5i9yU9opump"
   ],
   "wins": 86,
-  "losses": 136
+  "losses": 137
 }
