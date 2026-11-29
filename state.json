@@ -1,14 +1,6 @@
 {
-  "balance": 26.85964136673571,
-  "positions": {
-    "5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump": {
-      "symbol": "Epstein",
-      "entry": 6.10545e-05,
-      "peak": 6.71e-05,
-      "size": 2.98,
-      "opened": 1795945599.3907707
-    }
-  },
+  "balance": 26.93748611528004,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -225,5 +217,5 @@
     "5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump"
   ],
   "wins": 82,
-  "losses": 130
+  "losses": 131
 }
