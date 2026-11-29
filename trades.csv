@@ -209,3 +209,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-29 03:46:05,MemeGuys,5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump,0.000711444,0.0006029,-16.1,-0.5,stop loss,30.34
 2026-11-29 04:47:52,PUMPMAN,7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump,6.96193e-05,7.637e-05,8.6,0.26,trailing stop,27.87
 2026-11-29 04:47:52,peanooh,4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump,0.000101505,5.628e-05,-45.11,-1.23,stop loss,29.37
+2026-11-29 05:46:10,CHANCE,2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump,7.593179999999999e-05,0.0001035,34.94,1.03,take profit,30.39
