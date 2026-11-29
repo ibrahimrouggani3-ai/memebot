@@ -228,3 +228,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-29 19:26:10,GROKTIMUS,74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump,8.53854e-05,1.411e-06,-98.36,-2.67,stop loss,24.48
 2026-11-29 19:34:17,freg,28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump,6.76801e-05,5.365e-05,-21.52,-0.53,stop loss,23.95
 2026-11-29 19:38:19,GROKTIMUS,Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump,0.000121604,0.0001011,-17.69,-0.42,stop loss,23.53
+2026-11-29 20:18:43,Kimchi,AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE,8.82538e-05,5.91e-05,-33.7,-0.79,stop loss,22.74
