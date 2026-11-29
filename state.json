@@ -1,6 +1,14 @@
 {
-  "balance": 26.93748611528004,
-  "positions": {},
+  "balance": 24.24748611528004,
+  "positions": {
+    "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod": {
+      "symbol": "POD",
+      "entry": 5.39138e-05,
+      "peak": 5.644e-05,
+      "size": 2.69,
+      "opened": 1795952515.053205
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -214,7 +222,8 @@
     "4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump",
     "2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump",
     "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
-    "5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump"
+    "5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump",
+    "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod"
   ],
   "wins": 82,
   "losses": 131
