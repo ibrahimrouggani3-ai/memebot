@@ -212,3 +212,6 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-29 05:46:10,CHANCE,2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump,7.593179999999999e-05,0.0001035,34.94,1.03,take profit,30.39
 2026-11-29 09:40:38,凌龙,FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF,9.58288e-05,7.918e-05,-18.2,-0.55,stop loss,29.84
 2026-11-29 10:36:01,Epstein,5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump,6.10545e-05,1.611e-06,-97.39,-2.9,stop loss,26.94
+2026-11-29 12:36:03,POD,EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod,5.39138e-05,7.226e-05,32.69,0.88,take profit,25.4
+2026-11-29 12:38:03,WOLF21,3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump,6.541770000000001e-05,8.51e-05,28.79,0.7,take profit,25.97
+2026-11-29 12:38:03,NEMU,FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump,6.401380000000001e-05,5.357e-05,-17.15,-0.44,stop loss,28.08
