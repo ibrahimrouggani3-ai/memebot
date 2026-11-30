@@ -257,3 +257,6 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 11:57:09,If,H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump,5.11868e-05,4.077e-05,-21.15,-0.34,stop loss,15.6
 2026-11-30 12:02:09,XSTR,AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump,5.12979e-05,6.714e-05,29.57,0.46,take profit,16.06
 2026-11-30 12:53:57,tremps,BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump,6.18524e-05,3.867e-05,-38.11,-0.61,stop loss,15.45
+2026-11-30 14:20:56,INFINITE,daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or,8.62237e-05,0.0001539,76.7,1.18,take profit,16.63
+2026-11-30 14:22:57,Blade,3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump,6.301390000000001e-05,9.707e-05,52.5,0.87,take profit,17.5
+2026-11-30 14:28:59,INFINITE,GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump,0.000228361,0.0003306,43.32,0.76,take profit,18.26
