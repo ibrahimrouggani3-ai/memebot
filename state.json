@@ -1,14 +1,6 @@
 {
-  "balance": 14.52574032677439,
-  "positions": {
-    "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": {
-      "symbol": "DUCK",
-      "entry": 0.000182305,
-      "peak": 0.0001956,
-      "size": 1.44,
-      "opened": 1796019880.8489144
-    }
-  },
+  "balance": 15.401564906462275,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -266,5 +258,5 @@
     "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump"
   ],
   "wins": 94,
-  "losses": 159
+  "losses": 160
 }

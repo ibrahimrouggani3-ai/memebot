@@ -252,3 +252,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 03:56:53,Coin,HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump,8.33553e-05,7.039e-05,-16.4,-0.3,stop loss,17.72
 2026-11-30 06:23:40,AIB,bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump,0.0007711349999999999,2.125e-06,-99.73,-1.77,stop loss,15.95
 2026-11-30 06:31:43,NPC,F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump,5.07626e-05,5.171e-05,0.85,0.01,trailing stop,14.53
+2026-11-30 08:09:48,DUCK,7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump,0.000182305,0.000112,-39.18,-0.56,stop loss,15.4
