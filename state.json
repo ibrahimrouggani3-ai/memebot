@@ -1,14 +1,6 @@
 {
-  "balance": 15.241584916307987,
-  "positions": {
-    "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump": {
-      "symbol": "Chadmas",
-      "entry": 0.000167761,
-      "peak": 0.0001879,
-      "size": 1.56,
-      "opened": 1796063941.738573
-    }
-  },
+  "balance": 16.295313615523465,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -278,8 +270,9 @@
     "Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump",
     "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
     "3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump",
-    "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump"
+    "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+    "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump"
   ],
-  "wins": 101,
-  "losses": 167
+  "wins": 102,
+  "losses": 168
 }
