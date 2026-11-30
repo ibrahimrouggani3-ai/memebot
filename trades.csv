@@ -244,3 +244,7 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 01:54:20,Herd,8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump,6.721550000000001e-05,2.87e-05,-57.73,-0.99,stop loss,21.67
 2026-11-30 01:59:21,PNC,AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump,9.55561e-05,0.0001052,8.99,0.2,trailing stop,18.16
 2026-11-30 02:00:21,30,9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump,9.19706e-05,7.308e-05,-21.33,-0.38,stop loss,17.72
+2026-11-30 02:51:04,fuck,4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump,0.00024623799999999997,0.0001746,-29.8,-0.58,stop loss,19.09
+2026-11-30 02:51:04,PORN,3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump,4.18241e-05,1.968e-05,-53.42,-0.97,stop loss,19.94
+2026-11-30 02:58:07,Peepleware,9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump,6.23877e-05,5.908e-05,-6.25,-0.12,trailing stop,18.02
+2026-11-30 03:03:09,HEPE,HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump,5.94688e-05,5.735e-05,-4.53,-0.08,trailing stop,17.93
