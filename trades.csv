@@ -241,3 +241,6 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 00:28:17,Cooke,GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump,5.36714e-05,5.604e-05,3.37,0.08,time exit,21.26
 2026-11-30 00:32:18,MoonJak,AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump,0.000218059,0.0003027,37.43,0.8,take profit,18.42
 2026-11-30 00:32:18,Commotitty,CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump,0.00010261600000000001,0.0001369,32.08,0.61,take profit,20.95
+2026-11-30 01:54:20,Herd,8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump,6.721550000000001e-05,2.87e-05,-57.73,-0.99,stop loss,21.67
+2026-11-30 01:59:21,PNC,AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump,9.55561e-05,0.0001052,8.99,0.2,trailing stop,18.16
+2026-11-30 02:00:21,30,9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump,9.19706e-05,7.308e-05,-21.33,-0.38,stop loss,17.72

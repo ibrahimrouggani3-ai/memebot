@@ -1,12 +1,19 @@
 {
-  "balance": 20.946830692532362,
+  "balance": 17.723529528092563,
   "positions": {
-    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump": {
-      "symbol": "Herd",
-      "entry": 6.721550000000001e-05,
-      "peak": 6.784e-05,
-      "size": 1.72,
-      "opened": 1795998497.3466024
+    "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": {
+      "symbol": "fuck",
+      "entry": 0.00024623799999999997,
+      "peak": 0.0003095,
+      "size": 1.95,
+      "opened": 1796003660.128642
+    },
+    "3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump": {
+      "symbol": "PORN",
+      "entry": 4.18241e-05,
+      "peak": 4.18241e-05,
+      "size": 1.82,
+      "opened": 1796003961.6061811
     }
   },
   "seen": [
@@ -252,8 +259,12 @@
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
     "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
     "CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump",
-    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump"
+    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump",
+    "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+    "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
+    "9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump",
+    "3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump"
   ],
-  "wins": 92,
-  "losses": 150
+  "wins": 93,
+  "losses": 152
 }
