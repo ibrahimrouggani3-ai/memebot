@@ -1,14 +1,6 @@
 {
-  "balance": 14.44855582153123,
-  "positions": {
-    "BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump": {
-      "symbol": "tremps",
-      "entry": 6.18524e-05,
-      "peak": 6.18524e-05,
-      "size": 1.61,
-      "opened": 1796040129.8370469
-    }
-  },
+  "balance": 15.445058996832431,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -270,5 +262,5 @@
     "BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump"
   ],
   "wins": 96,
-  "losses": 161
+  "losses": 162
 }
