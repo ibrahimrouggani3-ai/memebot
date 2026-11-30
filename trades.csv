@@ -250,3 +250,5 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 03:03:09,HEPE,HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump,5.94688e-05,5.735e-05,-4.53,-0.08,trailing stop,17.93
 2026-11-30 03:54:52,Instagram ,6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump,6.242810000000001e-05,2.738e-06,-95.66,-1.72,stop loss,18.01
 2026-11-30 03:56:53,Coin,HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump,8.33553e-05,7.039e-05,-16.4,-0.3,stop loss,17.72
+2026-11-30 06:23:40,AIB,bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump,0.0007711349999999999,2.125e-06,-99.73,-1.77,stop loss,15.95
+2026-11-30 06:31:43,NPC,F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump,5.07626e-05,5.171e-05,0.85,0.01,trailing stop,14.53

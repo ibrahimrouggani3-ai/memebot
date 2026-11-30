@@ -1,12 +1,12 @@
 {
-  "balance": 15.947348810584039,
+  "balance": 14.52574032677439,
   "positions": {
-    "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": {
-      "symbol": "AIB",
-      "entry": 0.0007711349999999999,
-      "peak": 0.0008201,
-      "size": 1.77,
-      "opened": 1796015377.780228
+    "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": {
+      "symbol": "DUCK",
+      "entry": 0.000182305,
+      "peak": 0.0001956,
+      "size": 1.44,
+      "opened": 1796019880.8489144
     }
   },
   "seen": [
@@ -261,8 +261,10 @@
     "HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump",
     "6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump",
     "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
-    "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump"
+    "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+    "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
+    "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump"
   ],
-  "wins": 93,
-  "losses": 158
+  "wins": 94,
+  "losses": 159
 }
