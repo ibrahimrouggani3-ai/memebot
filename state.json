@@ -1,6 +1,14 @@
 {
-  "balance": 16.295313615523465,
-  "positions": {},
+  "balance": 13.327124274379225,
+  "positions": {
+    "8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": {
+      "symbol": "WINSTON",
+      "entry": 5.93577e-05,
+      "peak": 6.293e-05,
+      "size": 1.48,
+      "opened": 1796071649.9898422
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -271,8 +279,11 @@
     "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
     "3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump",
     "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-    "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump"
+    "5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+    "HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+    "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+    "8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump"
   ],
   "wins": 102,
-  "losses": 168
+  "losses": 170
 }
