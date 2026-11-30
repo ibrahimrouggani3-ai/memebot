@@ -261,3 +261,6 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 14:22:57,Blade,3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump,6.301390000000001e-05,9.707e-05,52.5,0.87,take profit,17.5
 2026-11-30 14:28:59,INFINITE,GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump,0.000228361,0.0003306,43.32,0.76,take profit,18.26
 2026-11-30 15:42:16,PEELY,83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump,7.62045e-05,6.269e-05,-18.56,-0.34,stop loss,17.92
+2026-11-30 16:41:38,DELIA,3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6,8.9284e-05,3.924e-05,-56.49,-0.91,stop loss,13.77
+2026-11-30 16:44:39,Biscuit,CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump,8.38401e-05,0.0001152,36.03,0.52,take profit,15.74
+2026-11-30 16:50:40,Santadia,CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump,0.000230886,0.0001918,-17.76,-0.32,stop loss,17.21
