@@ -1,12 +1,12 @@
 {
-  "balance": 18.92083582693045,
+  "balance": 20.946830692532362,
   "positions": {
-    "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump": {
-      "symbol": "Cooke",
-      "entry": 5.36714e-05,
-      "peak": 5.588e-05,
-      "size": 2.26,
-      "opened": 1795993306.1184363
+    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump": {
+      "symbol": "Herd",
+      "entry": 6.721550000000001e-05,
+      "peak": 6.784e-05,
+      "size": 1.72,
+      "opened": 1795998497.3466024
     }
   },
   "seen": [
@@ -249,8 +249,11 @@
     "eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB",
     "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
     "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
-    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+    "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+    "CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump",
+    "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump"
   ],
-  "wins": 89,
+  "wins": 92,
   "losses": 150
 }
