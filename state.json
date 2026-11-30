@@ -1,14 +1,6 @@
 {
-  "balance": 17.934369955556544,
-  "positions": {
-    "6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump": {
-      "symbol": "Instagram ",
-      "entry": 6.242810000000001e-05,
-      "peak": 6.242810000000001e-05,
-      "size": 1.8,
-      "opened": 1796007608.1283267
-    }
-  },
+  "balance": 17.71734881058404,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -259,8 +251,9 @@
     "3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump",
     "9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump",
     "HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump",
-    "6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump"
+    "6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump",
+    "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump"
   ],
   "wins": 93,
-  "losses": 156
+  "losses": 158
 }
