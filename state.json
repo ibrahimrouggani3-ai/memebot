@@ -1,6 +1,14 @@
 {
-  "balance": 15.933443859026,
-  "positions": {},
+  "balance": 14.44855582153123,
+  "positions": {
+    "BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump": {
+      "symbol": "tremps",
+      "entry": 6.18524e-05,
+      "peak": 6.18524e-05,
+      "size": 1.61,
+      "opened": 1796040129.8370469
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -256,8 +264,11 @@
     "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
     "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
     "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-    "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump"
+    "CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+    "H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump",
+    "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
+    "BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump"
   ],
-  "wins": 95,
-  "losses": 160
+  "wins": 96,
+  "losses": 161
 }
