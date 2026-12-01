@@ -1,12 +1,19 @@
 {
-  "balance": 13.934977640422678,
+  "balance": 12.698333656264852,
   "positions": {
-    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": {
-      "symbol": "SICLA",
-      "entry": 0.0012150300000000002,
-      "peak": 0.001335,
-      "size": 1.19,
-      "opened": 1796103309.2695532
+    "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump": {
+      "symbol": "xoxa",
+      "entry": 0.000109888,
+      "peak": 0.000109888,
+      "size": 1.37,
+      "opened": 1796111460.748775
+    },
+    "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump": {
+      "symbol": "FOLD",
+      "entry": 8.74458e-05,
+      "peak": 9.866e-05,
+      "size": 1.31,
+      "opened": 1796112067.711673
     }
   },
   "seen": [
@@ -298,8 +305,12 @@
     "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
     "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
     "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
-    "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump"
+    "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
+    "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
+    "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
+    "3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump",
+    "7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump"
   ],
-  "wins": 110,
-  "losses": 178
+  "wins": 112,
+  "losses": 179
 }
