@@ -1,5 +1,5 @@
 {
-  "balance": 11.462296465180309,
+  "balance": 11.519520994084811,
   "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
@@ -299,8 +299,9 @@
     "CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump",
     "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
     "FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA",
-    "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump"
+    "ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump",
+    "t2hPsyZ9mCR1BVQKj9Bga5AxTJrUS9st6GJ7531pump"
   ],
-  "wins": 114,
+  "wins": 115,
   "losses": 184
 }
