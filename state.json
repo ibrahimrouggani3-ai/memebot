@@ -1,12 +1,26 @@
 {
-  "balance": 15.242678252553372,
+  "balance": 11.319461019596595,
   "positions": {
-    "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": {
-      "symbol": "pork",
-      "entry": 0.000137562,
-      "peak": 0.0001431,
-      "size": 1.51,
-      "opened": 1796087241.0978622
+    "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump": {
+      "symbol": "ELBOCA",
+      "entry": 0.000111302,
+      "peak": 0.000115,
+      "size": 1.55,
+      "opened": 1796095003.6234179
+    },
+    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": {
+      "symbol": "PEGE",
+      "entry": 0.000991113,
+      "peak": 0.001195,
+      "size": 1.4,
+      "opened": 1796095003.6234689
+    },
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": {
+      "symbol": "FI",
+      "entry": 0.000929907,
+      "peak": 0.000929907,
+      "size": 1.26,
+      "opened": 1796095003.6235242
     }
   },
   "seen": [
@@ -291,8 +305,11 @@
     "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
     "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
     "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
-    "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump"
+    "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump",
+    "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
   ],
   "wins": 107,
-  "losses": 174
+  "losses": 175
 }

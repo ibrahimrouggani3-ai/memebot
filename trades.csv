@@ -280,3 +280,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-12-01 00:00:07,Larpinu,27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump,0.000108373,0.0001565,42.96,0.63,take profit,15.27
 2026-12-01 01:03:17,CS,skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump,0.000340168,0.0003221,-6.26,-0.1,time exit,16.8
 2026-12-01 01:12:28,LMSM,8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump,0.000127058,0.0001247,-2.84,-0.05,trailing stop,15.24
+2026-12-01 03:16:43,pork,5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump,0.000137562,2.639e-05,-81.01,-1.22,stop loss,15.53
