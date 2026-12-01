@@ -278,3 +278,5 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-11-30 22:55:56,ILLAMA,DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump,0.000405111,0.000443,8.26,0.15,trailing stop,16.6
 2026-11-30 23:50:01,Winston,7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump,0.00025290400000000003,0.0002059,-19.4,-0.32,stop loss,16.28
 2026-12-01 00:00:07,Larpinu,27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump,0.000108373,0.0001565,42.96,0.63,take profit,15.27
+2026-12-01 01:03:17,CS,skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump,0.000340168,0.0003221,-6.26,-0.1,time exit,16.8
+2026-12-01 01:12:28,LMSM,8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump,0.000127058,0.0001247,-2.84,-0.05,trailing stop,15.24

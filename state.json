@@ -1,12 +1,12 @@
 {
-  "balance": 15.27235623748733,
+  "balance": 15.242678252553372,
   "positions": {
-    "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump": {
-      "symbol": "CS",
-      "entry": 0.000340168,
-      "peak": 0.000340168,
-      "size": 1.63,
-      "opened": 1796082601.279882
+    "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": {
+      "symbol": "pork",
+      "entry": 0.000137562,
+      "peak": 0.0001431,
+      "size": 1.51,
+      "opened": 1796087241.0978622
     }
   },
   "seen": [
@@ -289,8 +289,10 @@
     "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump",
     "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
     "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
-    "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump"
+    "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+    "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+    "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump"
   ],
   "wins": 107,
-  "losses": 172
+  "losses": 174
 }
