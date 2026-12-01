@@ -1,6 +1,14 @@
 {
-  "balance": 12.29977388132512,
-  "positions": {},
+  "balance": 9.722814738521972,
+  "positions": {
+    "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
+      "symbol": "OFFCUT",
+      "entry": 0.000107969,
+      "peak": 0.0001296,
+      "size": 1.11,
+      "opened": 1796164472.5418375
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -304,8 +312,13 @@
     "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
     "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
     "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-    "2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump"
+    "2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump",
+    "ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump",
+    "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+    "1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump",
+    "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+    "DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump"
   ],
   "wins": 117,
-  "losses": 186
+  "losses": 190
 }
