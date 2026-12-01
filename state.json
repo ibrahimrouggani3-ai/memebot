@@ -1,6 +1,14 @@
 {
-  "balance": 16.597110959221215,
-  "positions": {},
+  "balance": 15.27235623748733,
+  "positions": {
+    "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump": {
+      "symbol": "CS",
+      "entry": 0.000340168,
+      "peak": 0.000340168,
+      "size": 1.63,
+      "opened": 1796082601.279882
+    }
+  },
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -278,8 +286,11 @@
     "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
     "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
     "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
-    "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump"
+    "7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump",
+    "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+    "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+    "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump"
   ],
-  "wins": 106,
-  "losses": 171
+  "wins": 107,
+  "losses": 172
 }
