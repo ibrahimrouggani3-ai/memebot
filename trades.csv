@@ -306,3 +306,4 @@ time,symbol,address,entry,exit,pnl_pct,pnl_usd,reason,balance_after
 2026-12-01 22:32:31,cleudia,7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump,0.000706596,0.0004985,-30.16,-0.33,stop loss,10.47
 2026-12-01 22:34:32,HOE,ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump,0.000324109,0.0001666,-49.11,-0.6,stop loss,11.1
 2026-12-01 22:40:39,FOMOGUY,DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump,3.93193e-05,2.923e-05,-26.4,-0.26,stop loss,9.72
+2026-12-02 00:09:10,OFFCUT,Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump,0.000107969,8.837e-05,-18.97,-0.21,stop loss,10.62

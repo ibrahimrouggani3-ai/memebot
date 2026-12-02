@@ -1,12 +1,12 @@
 {
-  "balance": 9.722814738521972,
+  "balance": 9.562237656211309,
   "positions": {
-    "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
-      "symbol": "OFFCUT",
-      "entry": 0.000107969,
-      "peak": 0.0001296,
-      "size": 1.11,
-      "opened": 1796164472.5418375
+    "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump": {
+      "symbol": "RIPBUFFETT",
+      "entry": 6.59833e-05,
+      "peak": 7.951e-05,
+      "size": 1.06,
+      "opened": 1796170150.7714279
     }
   },
   "seen": [
@@ -317,8 +317,9 @@
     "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
     "1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump",
     "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
-    "DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump"
+    "DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump",
+    "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump"
   ],
   "wins": 117,
-  "losses": 190
+  "losses": 191
 }
