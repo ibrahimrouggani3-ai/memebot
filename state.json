@@ -1,14 +1,6 @@
 {
-  "balance": 9.562237656211309,
-  "positions": {
-    "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump": {
-      "symbol": "RIPBUFFETT",
-      "entry": 6.59833e-05,
-      "peak": 7.951e-05,
-      "size": 1.06,
-      "opened": 1796170150.7714279
-    }
-  },
+  "balance": 9.633980709377791,
+  "positions": {},
   "seen": [
     "GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump",
     "Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump",
@@ -321,5 +313,5 @@
     "DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump"
   ],
   "wins": 117,
-  "losses": 191
+  "losses": 192
 }
